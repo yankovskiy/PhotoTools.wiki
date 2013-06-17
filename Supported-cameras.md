@@ -1,5 +1,3 @@
-Supported cameras:
-----------
 ####Canon
 
 * 1Ds
