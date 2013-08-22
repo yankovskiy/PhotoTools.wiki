@@ -1,3 +1,12 @@
+### Version 0.4
+New:
+* Rework UI.
+* Added supporting tablets.
+* PhotoTools curently supporting android version from 1.6 to 4.3.
+
+Changes:
+* Temporary removal of English (to be rewritten)
+
 ### Version 0.3
 New:
 * DoF calculator: added subject distance field for calculation near and far depth of field distances.
