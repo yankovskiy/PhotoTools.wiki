@@ -1,3 +1,7 @@
+### Version 0.4.1
+Fixed:
+* Broken link to the android market.
+
 ### Version 0.4
 New:
 * Rework UI.
