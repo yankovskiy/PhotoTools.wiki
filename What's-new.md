@@ -1,3 +1,11 @@
+### Version 0.5.1
+New:
+* Definitions of civil dawn, nautical twilight ...
+* Sony SLT cameras
+Fixed:
+* Incorrect application lifecycle for sunset/sunrise calculator
+* Aperture value in DoF now is not saved
+
 ### Version 0.5
 New:
 * Sunset/sunrise calculator
