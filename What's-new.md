@@ -1,3 +1,16 @@
+### Version 0.7
+New:
+* The interface is changed
+* The possibility to choose a step of change EV is added in the calculator of the exposure pairs
+* The ranges of ISO values and aperture’s values are expanded in the calculator of the exposure pairs
+* The possibility of the choice of a time zone from the list in case of difficulty of its definition is added in the calculator of sunsets and sunrises.
+* The possibility of the choice of the measure units for the distance of focusing and the results of calculations, is added in the DoF-calculator
+* English localization is added
+
+### Version 0.6
+New:
+* The possibility of saving of the chosen locations is added in the calculator of the time of sunsets and sunrises.
+
 ### Version 0.5.1
 New:
 * Definitions of civil dawn, nautical twilight ...
