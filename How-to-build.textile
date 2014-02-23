@@ -1,0 +1,12 @@
+1. You should get library:
+git clone https://github.com/yankovskiy/WheelWidget.git
+git clone https://github.com/yankovskiy/common_libs.git
+
+2. You should get Photo Tools:
+git clone https://github.com/yankovskiy/PhotoTools.git
+
+3. Add library and project into eclipse
+
+4. Build
+
+Note: for use google maps in your build you must be create key "here":https://code.google.com/apis/console/
