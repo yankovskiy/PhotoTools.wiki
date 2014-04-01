@@ -6,6 +6,6 @@
 
 In other case plug-in is a common android application.
 
-Your can use [https://github.com/yankovskiy/PluginExample](PluginExample) for create your custom plug-in.
+Your can use [PluginExample](https://github.com/yankovskiy/PluginExample) for create your custom plug-in.
 
 **Note:** Photo Tools does not automatically gets link to your plug-in in the Google Play. If you want publish link to your plug-in in Photo Tools please send email.
