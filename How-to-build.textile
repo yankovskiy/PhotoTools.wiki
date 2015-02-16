@@ -1,12 +1,8 @@
-1. Get library:
-git clone https://github.com/yankovskiy/WheelWidget.git
-git clone https://github.com/yankovskiy/common_libs.git
-
-2. Get Photo Tools:
+1. Get Photo Tools:
 git clone https://github.com/yankovskiy/PhotoTools.git
 
-3. Add library and project into eclipse
+2. Add project into Android Studio
 
-4. Build
+3. Build
 
 Note: for use google maps in your build you must be create key "here":https://code.google.com/apis/console/ and put key into AndroidManifest.xml
